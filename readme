@@ -1,0 +1,24 @@
+fstr                                                                       [wip]
+--------------------------------------------------------------------------------
+
+A reimplementation of strings just to speedup comparison (sort and find).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------
+by Hugo Coto                                                        zlib license
