@@ -1,24 +1,24 @@
 fstr                                                                       [wip]
 --------------------------------------------------------------------------------
 
-A reimplementation of strings just to speedup comparison (sort and find).
+Single-header C99/C++11 library for fast immutable strings and fuzzy search.
 
+- Fast_Str: immutable NUL-terminated string (const char *) with an 8-byte
+  header (length + 4-byte prefix) for O(1) length and fast comparison.
+- Fast_Str_Pool: slab arena + SoA layout (64-bit char masks, sizes, pointers)
+  for cache-friendly exact sort, bit-parallel fuzzy filter, and fuzzy ranking.
+- Fuzzy search: gap- and typo-tolerant matching (bit-parallel LCS pre-filter
+  + affine-gap Gotoh alignment).
 
+Usage (in one C/C++ file):
 
+  #define INCLUDE_FSTR_IMPLEMENTATION
+  #include "fstr.h"
 
+Build & test:
 
-
-
-
-
-
-
-
-
-
-
-
-
+  make            # builds main (CLI example) and test
+  make check      # runs test suite
 
 --------------------------------------------------------------------------------
 by Hugo Coto                                                        zlib license
